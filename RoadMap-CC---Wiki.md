@@ -14,7 +14,7 @@ Basicamente, os dados acerca das disciplinas foram obtidas por meio de pdfs e pl
 | [Relação de turmas, vagas e professores 2018.1 (aka pijama)](https://drive.google.com/file/d/1eFZIAkfWL4fkJGqfUZYMiIcG-FGILs_9/view?usp=sharing) | vagas das disciplinas | 
 | [Relação de turmas, vagas e professores 2018.2 (aka pijama)](https://drive.google.com/file/d/1CiwiLcCsVsjxdPsG6M-PX6SPcxVTEQF4/view?usp=sharing)| vagas das disciplinas |
 
-> Obs: Você só conseguirá visualizar as planilhas das vagas das turmas se estiver logado com o email ccc.
+> Obs: Você só conseguirá visualizar as planilhas das vagas das disciplinas se estiver logado com o email ccc.
 
 
 

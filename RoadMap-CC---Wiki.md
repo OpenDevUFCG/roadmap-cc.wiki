@@ -4,7 +4,7 @@ no Roadmap CC podem ser utilizados por outros usuários que precisarem.
 
 ### Como os dados foram obtidos?
 
-Basicamente, os dados acerca das disciplinas foram obridas por meio de pdfs e planilhas disponibilizadas pelo coordenação do curso, que sempre ficam disponíveis durante o período de matrícula. A PRE disponibiliza as informações acerca dos pré-requisitos das disciplinas, mas quando tentamos fazer o download do arquivo, por exemplo, esse [aqui](https://pre.ufcg.edu.br:8443/RelatoriosPRE/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FRelatorios%2FPublic&reportUnit=%2FRelatorios%2FPublic%2FcurriculoCursoComPrerequisitos&standAlone=true), gastaremos algum tempo para corrigir a formatação, mesmo que tentemos fazer isso de forma automática, por isso optamos por fazer um pouco de trabalho manual, até porque essas informações provavelmente mudarão pouco.
+Basicamente, os dados acerca das disciplinas foram obtidas por meio de pdfs e planilhas disponibilizadas pelo coordenação do curso, que sempre ficam disponíveis durante o período de matrícula. A PRE disponibiliza as informações dos pré-requisitos das disciplinas, mas quando tentamos fazer o download do arquivo, por exemplo, esse [aqui](https://pre.ufcg.edu.br:8443/RelatoriosPRE/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FRelatorios%2FPublic&reportUnit=%2FRelatorios%2FPublic%2FcurriculoCursoComPrerequisitos&standAlone=true), gastaremos algum tempo para corrigir a formatação, mesmo que tentemos fazer isso de forma automática, por isso optamos por fazer um pouco de trabalho manual, até porque essas informações provavelmente mudarão pouco.
 ### Links usados para construção do csv:
 
 |  Recurso      | Conteúdo extraído | 
